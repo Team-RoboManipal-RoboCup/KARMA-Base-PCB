@@ -1206,8 +1206,8 @@
 		(uuid "4bdf4a61-fbb3-49ca-823e-96da57364b19")
 	)
 	(rectangle
-		(start 173.99 73.66)
-		(end 220.98 101.6)
+		(start 162.56 64.77)
+		(end 209.55 92.71)
 		(stroke
 			(width 0)
 			(type default)
@@ -1254,8 +1254,8 @@
 		(uuid "aca4f106-fdb0-4001-9ad2-8cdda95e9b7b")
 	)
 	(rectangle
-		(start 167.005 25.4)
-		(end 236.855 59.69)
+		(start 160.655 20.32)
+		(end 230.505 54.61)
 		(stroke
 			(width 0)
 			(type default)
@@ -1385,7 +1385,7 @@
 	)
 	(text "Base Power"
 		(exclude_from_sim no)
-		(at 172.974 23.114 0)
+		(at 166.624 18.034 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1431,7 +1431,7 @@
 	)
 	(text "Mounting Holes\n"
 		(exclude_from_sim no)
-		(at 181.356 72.39 0)
+		(at 169.926 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1465,7 +1465,7 @@
 	)
 	(text_box "Mounting holes for earthing are used to connect the PCB’s ground plane to the chassis or metal enclosure, providing a safety discharge path and reducing EMI (electromagnetic interference)."
 		(exclude_from_sim no)
-		(at 176.53 87.63 0)
+		(at 165.1 78.74 0)
 		(size 41.275 11.43)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1496,7 +1496,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.995 49.53) (xy 213.995 50.165)
+			(xy 207.645 44.45) (xy 207.645 45.085)
 		)
 		(stroke
 			(width 0)
@@ -1526,7 +1526,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 52.07) (xy 181.61 50.8)
+			(xy 175.26 46.99) (xy 175.26 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1536,7 +1536,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.995 49.53) (xy 217.17 49.53)
+			(xy 207.645 44.45) (xy 210.82 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1546,7 +1546,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 33.02) (xy 213.36 34.29)
+			(xy 207.01 27.94) (xy 207.01 29.21)
 		)
 		(stroke
 			(width 0)
@@ -1556,7 +1556,7 @@
 	)
 	(wire
 		(pts
-			(xy 178.435 33.02) (xy 178.435 33.655)
+			(xy 172.085 27.94) (xy 172.085 28.575)
 		)
 		(stroke
 			(width 0)
@@ -1566,7 +1566,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 33.02) (xy 217.17 33.02)
+			(xy 207.01 27.94) (xy 210.82 27.94)
 		)
 		(stroke
 			(width 0)
@@ -1586,7 +1586,7 @@
 	)
 	(wire
 		(pts
-			(xy 178.435 33.02) (xy 182.88 33.02)
+			(xy 172.085 27.94) (xy 176.53 27.94)
 		)
 		(stroke
 			(width 0)
@@ -1636,7 +1636,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 50.8) (xy 182.88 50.8)
+			(xy 175.26 45.72) (xy 176.53 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1646,7 +1646,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 46.99) (xy 215.9 46.99)
+			(xy 210.82 41.91) (xy 209.55 41.91)
 		)
 		(stroke
 			(width 0)
@@ -1656,7 +1656,7 @@
 	)
 	(global_label "24V_BASE_M"
 		(shape input)
-		(at 215.9 46.99 180)
+		(at 209.55 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1666,7 +1666,7 @@
 		)
 		(uuid "1bb0f164-4427-4596-9c0e-667b42b676fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.3035 46.99 0)
+			(at 194.9535 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1752,7 +1752,7 @@
 	)
 	(global_label "24V_BASE_M"
 		(shape input)
-		(at 182.88 48.26 180)
+		(at 176.53 43.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1762,7 +1762,7 @@
 		)
 		(uuid "4fa09e91-023c-4ac2-80c4-96784e86064f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.2835 48.26 0)
+			(at 161.9335 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1896,7 +1896,7 @@
 	)
 	(global_label "24V_BASE_M"
 		(shape input)
-		(at 182.88 30.48 180)
+		(at 176.53 25.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1906,7 +1906,7 @@
 		)
 		(uuid "af37c625-d3a5-4eb2-b046-c1e26fef054b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.2835 30.48 0)
+			(at 161.9335 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1944,7 +1944,7 @@
 	)
 	(global_label "24V_BASE_M"
 		(shape input)
-		(at 217.17 30.48 180)
+		(at 210.82 25.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1954,7 +1954,7 @@
 		)
 		(uuid "c8818152-0b96-496c-87ca-5b3774f2b394")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 202.5735 30.48 0)
+			(at 196.2235 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2265,7 +2265,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 81.28 0)
+		(at 184.15 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2276,7 +2276,7 @@
 		(fields_autoplaced yes)
 		(uuid "038a2bf6-9b6b-4d02-8eb9-a6a7e5b87433")
 		(property "Reference" "#PWR050"
-			(at 195.58 87.63 0)
+			(at 184.15 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2287,7 +2287,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 85.725 0)
+			(at 184.15 76.835 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2297,7 +2297,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 81.28 0)
+			(at 184.15 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2308,7 +2308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 81.28 0)
+			(at 184.15 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2319,7 +2319,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 81.28 0)
+			(at 184.15 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2343,7 +2343,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 213.36 78.74 0)
+		(at 201.93 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2354,7 +2354,7 @@
 		(fields_autoplaced yes)
 		(uuid "11dd90bd-b717-4f82-b7f1-d67fa7f86200")
 		(property "Reference" "H8"
-			(at 215.9 76.1999 0)
+			(at 204.47 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2365,7 +2365,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 215.9 78.7399 0)
+			(at 204.47 69.8499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2377,7 +2377,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad_TopBottom"
-			(at 213.36 78.74 0)
+			(at 201.93 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2388,7 +2388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 78.74 0)
+			(at 201.93 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2399,7 +2399,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 213.36 78.74 0)
+			(at 201.93 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3486,7 +3486,7 @@
 	)
 	(symbol
 		(lib_id "customs:XT_connect")
-		(at 187.96 25.4 0)
+		(at 181.61 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3496,7 +3496,7 @@
 		(dnp no)
 		(uuid "1e9b99a8-c141-4ac2-9d1c-15f9570b3675")
 		(property "Reference" "J6"
-			(at 196.342 29.21 0)
+			(at 189.992 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3507,7 +3507,7 @@
 			)
 		)
 		(property "Value" "MOTOR 1 PWR"
-			(at 184.15 37.846 0)
+			(at 177.8 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3518,7 +3518,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3529,7 +3529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3540,7 +3540,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3551,7 +3551,7 @@
 			)
 		)
 		(property "MF" "AMASS"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3563,7 +3563,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "16.00 mm"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,7 +3575,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3587,7 +3587,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,7 +3599,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=eda"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3611,7 +3611,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3623,7 +3623,7 @@
 			)
 		)
 		(property "PARTREV" "V1.2"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3635,7 +3635,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=snap"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3647,7 +3647,7 @@
 			)
 		)
 		(property "MP" "XT60-M"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3659,7 +3659,7 @@
 			)
 		)
 		(property "Description_1" "Plug; DC supply; XT60; male; PIN: 2; for cable; soldered; 30A; 500V"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3671,7 +3671,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3683,7 +3683,7 @@
 			)
 		)
 		(property "MANUFACTURER" "AMASS"
-			(at 187.96 25.4 0)
+			(at 181.61 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3936,7 +3936,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 177.8 78.74 0)
+		(at 166.37 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -3947,7 +3947,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f87a455-d913-4ef4-9086-169eed1916a6")
 		(property "Reference" "H5"
-			(at 180.34 76.1999 0)
+			(at 168.91 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3958,7 +3958,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 180.34 78.7399 0)
+			(at 168.91 69.8499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3970,7 +3970,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_ISO14580_Pad"
-			(at 177.8 78.74 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3981,7 +3981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 78.74 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3992,7 +3992,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 177.8 78.74 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4931,7 +4931,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 178.435 33.655 0)
+		(at 172.085 28.575 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4942,7 +4942,7 @@
 		(fields_autoplaced yes)
 		(uuid "738da2a9-24da-488c-8ced-5d54441b5540")
 		(property "Reference" "#PWR025"
-			(at 178.435 40.005 0)
+			(at 172.085 34.925 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4953,7 +4953,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 178.435 38.735 0)
+			(at 172.085 33.655 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4963,7 +4963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 178.435 33.655 0)
+			(at 172.085 28.575 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4974,7 +4974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 178.435 33.655 0)
+			(at 172.085 28.575 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4985,7 +4985,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 178.435 33.655 0)
+			(at 172.085 28.575 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5009,7 +5009,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 213.995 50.165 0)
+		(at 207.645 45.085 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5020,7 +5020,7 @@
 		(fields_autoplaced yes)
 		(uuid "73fca508-af53-4095-a387-712be795cf1a")
 		(property "Reference" "#PWR032"
-			(at 213.995 56.515 0)
+			(at 207.645 51.435 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +5031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 213.995 55.245 0)
+			(at 207.645 50.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5041,7 +5041,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.995 50.165 0)
+			(at 207.645 45.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5052,7 +5052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.995 50.165 0)
+			(at 207.645 45.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5063,7 +5063,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.995 50.165 0)
+			(at 207.645 45.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5087,7 +5087,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 195.58 78.74 0)
+		(at 184.15 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -5098,7 +5098,7 @@
 		(fields_autoplaced yes)
 		(uuid "77825f20-8f9f-40fc-b523-2bc1f663f333")
 		(property "Reference" "H6"
-			(at 198.12 76.1999 0)
+			(at 186.69 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5109,7 +5109,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 198.12 78.7399 0)
+			(at 186.69 69.8499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5121,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_ISO14580_Pad"
-			(at 195.58 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,7 +5143,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 195.58 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5167,7 +5167,7 @@
 	)
 	(symbol
 		(lib_id "customs:XT_connect")
-		(at 187.96 43.18 0)
+		(at 181.61 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5177,7 +5177,7 @@
 		(dnp no)
 		(uuid "7d265636-d56d-4e85-9eb5-200a691696f9")
 		(property "Reference" "J7"
-			(at 196.342 47.498 0)
+			(at 189.992 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5188,7 +5188,7 @@
 			)
 		)
 		(property "Value" "MOTOR 3 PWR"
-			(at 187.198 56.388 0)
+			(at 180.848 51.308 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5199,7 +5199,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5210,7 +5210,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5221,7 +5221,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5232,7 +5232,7 @@
 			)
 		)
 		(property "MF" "AMASS"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5244,7 +5244,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "16.00 mm"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5256,7 +5256,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5268,7 +5268,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5280,7 +5280,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=eda"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5292,7 +5292,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5304,7 +5304,7 @@
 			)
 		)
 		(property "PARTREV" "V1.2"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,7 +5316,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=snap"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,7 +5328,7 @@
 			)
 		)
 		(property "MP" "XT60-M"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5340,7 +5340,7 @@
 			)
 		)
 		(property "Description_1" "Plug; DC supply; XT60; male; PIN: 2; for cable; soldered; 30A; 500V"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5352,7 +5352,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5364,7 @@
 			)
 		)
 		(property "MANUFACTURER" "AMASS"
-			(at 187.96 43.18 0)
+			(at 181.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6296,7 +6296,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 213.36 34.29 0)
+		(at 207.01 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6307,7 +6307,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4ee8dc3-7428-46b8-aaec-c7d95d542fc9")
 		(property "Reference" "#PWR031"
-			(at 213.36 40.64 0)
+			(at 207.01 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6318,7 +6318,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 213.36 39.37 0)
+			(at 207.01 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6328,7 +6328,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 34.29 0)
+			(at 207.01 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6339,7 +6339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 34.29 0)
+			(at 207.01 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +6350,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.36 34.29 0)
+			(at 207.01 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6374,7 +6374,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 213.36 81.28 0)
+		(at 201.93 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6384,7 +6384,7 @@
 		(dnp no)
 		(uuid "a4f61037-9fd2-4dba-b61c-3a65e205090d")
 		(property "Reference" "#PWR074"
-			(at 213.36 87.63 0)
+			(at 201.93 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6395,7 @@
 			)
 		)
 		(property "Value" "ISOGND"
-			(at 213.36 85.598 0)
+			(at 201.93 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6405,7 +6405,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 81.28 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6416,7 +6416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 81.28 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6427,7 +6427,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 213.36 81.28 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,7 +7286,7 @@
 	)
 	(symbol
 		(lib_id "customs:XT_connect")
-		(at 222.25 41.91 0)
+		(at 215.9 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7296,7 +7296,7 @@
 		(dnp no)
 		(uuid "be876c55-234a-4046-a966-5d7062eb21a7")
 		(property "Reference" "J14"
-			(at 230.378 45.974 0)
+			(at 224.028 40.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7307,7 +7307,7 @@
 			)
 		)
 		(property "Value" "MOTOR 4 PWR"
-			(at 220.98 55.118 0)
+			(at 214.63 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7318,7 +7318,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7329,7 +7329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +7340,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7351,7 +7351,7 @@
 			)
 		)
 		(property "MF" "AMASS"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7363,7 +7363,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "16.00 mm"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7375,7 +7375,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7387,7 +7387,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +7399,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=eda"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7411,7 +7411,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7423,7 +7423,7 @@
 			)
 		)
 		(property "PARTREV" "V1.2"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +7435,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=snap"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7447,7 +7447,7 @@
 			)
 		)
 		(property "MP" "XT60-M"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7459,7 +7459,7 @@
 			)
 		)
 		(property "Description_1" "Plug; DC supply; XT60; male; PIN: 2; for cable; soldered; 30A; 500V"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7471,7 +7471,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7483,7 +7483,7 @@
 			)
 		)
 		(property "MANUFACTURER" "AMASS"
-			(at 222.25 41.91 0)
+			(at 215.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7742,7 +7742,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 181.61 52.07 0)
+		(at 175.26 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7753,7 +7753,7 @@
 		(fields_autoplaced yes)
 		(uuid "c3c3288b-177f-4e80-b0c3-6c34422a933c")
 		(property "Reference" "#PWR026"
-			(at 181.61 58.42 0)
+			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7764,7 +7764,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 181.61 57.15 0)
+			(at 175.26 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7774,7 +7774,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 52.07 0)
+			(at 175.26 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7785,7 +7785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 52.07 0)
+			(at 175.26 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7796,7 +7796,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 52.07 0)
+			(at 175.26 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8349,7 +8349,7 @@
 	)
 	(symbol
 		(lib_id "customs:XT_connect")
-		(at 222.25 25.4 0)
+		(at 215.9 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8359,7 +8359,7 @@
 		(dnp no)
 		(uuid "f0ec8d62-2706-428d-aa39-65c68cfb08f8")
 		(property "Reference" "J13"
-			(at 231.14 28.956 0)
+			(at 224.79 23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8370,7 +8370,7 @@
 			)
 		)
 		(property "Value" "MOTOR 2 PWR"
-			(at 220.98 38.1 0)
+			(at 214.63 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8381,7 +8381,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8392,7 +8392,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8403,7 +8403,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8414,7 +8414,7 @@
 			)
 		)
 		(property "MF" "AMASS"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8426,7 +8426,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "16.00 mm"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8438,7 +8438,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8450,7 +8450,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8462,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=eda"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8474,7 +8474,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8486,7 +8486,7 @@
 			)
 		)
 		(property "PARTREV" "V1.2"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8498,7 +8498,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT60-M/AMASS/view-part/?ref=snap"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8510,7 +8510,7 @@
 			)
 		)
 		(property "MP" "XT60-M"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8522,7 +8522,7 @@
 			)
 		)
 		(property "Description_1" "Plug; DC supply; XT60; male; PIN: 2; for cable; soldered; 30A; 500V"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8534,7 +8534,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8546,7 +8546,7 @@
 			)
 		)
 		(property "MANUFACTURER" "AMASS"
-			(at 222.25 25.4 0)
+			(at 215.9 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9022,7 +9022,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 81.28 0)
+		(at 166.37 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9033,7 +9033,7 @@
 		(fields_autoplaced yes)
 		(uuid "fe7e1803-faa3-48f8-914e-5d39a7a6398f")
 		(property "Reference" "#PWR051"
-			(at 177.8 87.63 0)
+			(at 166.37 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9044,7 +9044,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 85.725 0)
+			(at 166.37 76.835 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9054,7 +9054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 81.28 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9065,7 +9065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 81.28 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9076,7 +9076,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 81.28 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

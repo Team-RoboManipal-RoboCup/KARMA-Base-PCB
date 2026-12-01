@@ -6488,6 +6488,16 @@
 		)
 		(uuid "5174108c-4db0-453d-88b8-c827b8c82972")
 	)
+	(text "Base Power Distribution Board"
+		(exclude_from_sim no)
+		(at 225.552 174.498 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "55b654b5-cc35-4022-a3a4-4cc9a6db4ab9")
+	)
 	(text "Main Power"
 		(exclude_from_sim no)
 		(at 88.9 107.95 0)
@@ -6765,10 +6775,22 @@
 		(uuid "2fc7c61a-e402-4d2a-b4f1-b623c329b02a")
 	)
 	(junction
+		(at 58.42 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34561432-2e88-4bab-b7b1-434986ac4ff2")
+	)
+	(junction
 		(at 264.0484 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38f5f332-2bc2-4e7a-b691-ef5acbc23188")
+	)
+	(junction
+		(at 33.02 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4296df8f-ddbe-40f8-aaea-2a87c23c46a6")
 	)
 	(junction
 		(at 160.02 92.71)
@@ -7265,6 +7287,16 @@
 			(type default)
 		)
 		(uuid "0ebf221e-591a-4bc9-95b4-81422388671d")
+	)
+	(wire
+		(pts
+			(xy 35.56 157.48) (xy 35.56 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115cda6f-c25a-4e01-b478-7a364bec0395")
 	)
 	(wire
 		(pts
@@ -7803,6 +7835,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 157.48) (xy 55.88 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a45d093-63cc-4720-a491-f6a7e60f9b65")
+	)
+	(wire
+		(pts
 			(xy 182.88 135.89) (xy 189.23 135.89)
 		)
 		(stroke
@@ -8195,6 +8237,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 157.48) (xy 55.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667ef9ec-c28f-418b-8901-37e0a5c37248")
+	)
+	(wire
+		(pts
 			(xy 35.56 173.99) (xy 36.83 173.99)
 		)
 		(stroke
@@ -8527,6 +8579,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 153.67) (xy 33.02 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90b58f7c-369a-4ea9-acb1-a2c0c28bf495")
+	)
+	(wire
+		(pts
 			(xy 182.88 120.65) (xy 181.61 120.65)
 		)
 		(stroke
@@ -8725,6 +8787,16 @@
 			(type default)
 		)
 		(uuid "b6f1644b-8542-47f3-be0a-70772436f965")
+	)
+	(wire
+		(pts
+			(xy 43.18 157.48) (xy 35.56 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b712889a-3761-411e-8ed0-2a183074a8ae")
 	)
 	(wire
 		(pts
@@ -9078,6 +9150,16 @@
 			(type default)
 		)
 		(uuid "f448fe2a-47e4-4b1e-8cbd-a140cb1641f8")
+	)
+	(wire
+		(pts
+			(xy 55.88 153.67) (xy 58.42 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f49b8c82-a655-46af-aebd-95c3f3d66366")
 	)
 	(wire
 		(pts
@@ -17853,6 +17935,87 @@
 			(project "base_pcb"
 				(path "/5e630bad-85ba-4dc8-80d3-c06058677d89"
 					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 45.72 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa16e46c-65c0-469f-815d-2fcfb2f06797")
+		(property "Reference" "C3"
+			(at 50.546 159.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "blank"
+			(at 43.434 158.496 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 45.72 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 45.72 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fed03f87-66b2-414d-8dbc-8f37e0f4693c")
+		)
+		(pin "1"
+			(uuid "a1fbe4c0-f0ff-4736-ba69-9489d5e46450")
+		)
+		(instances
+			(project "base_pcb"
+				(path "/5e630bad-85ba-4dc8-80d3-c06058677d89"
+					(reference "C3")
 					(unit 1)
 				)
 			)
